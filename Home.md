@@ -61,7 +61,7 @@ int main()
  Output::saveSolutionSet(P,"Population.txt"); //to save the results in a file
 }
 ```
-Results of applying the function `Output::showOnlyObjectives(P)`:
+Results on the screen of applying the function `Output::showOnlyObjectives(P)`:
 ```
 1) [ 3.53060763921936e-06 0.000599969645878189 0.499396499746483 ]
 2) [ 0.000187641431096533 1.45717945383981e-06 0.49981090138945 ]
