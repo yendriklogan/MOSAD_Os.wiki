@@ -7,11 +7,11 @@ MOSAD_Os stand for Multi-objective Simulated Annealing based on Decomposition so
 
 For example, the use of the MOSA/D-O algorithm first is necessary to create the object:
 ```C++
-#include "headers/MOSAD_O.h"
+#include "headers/MOSAD_O.h" //library for MOSA/D-=
 
 int main()
 {
- MOSAD_O* algo1 = new MOSAD_O();
+ MOSAD_O* algo1 = new MOSAD_O(); //Instance
 }
 ```
 Next, the object must be initialized:
@@ -22,7 +22,7 @@ int main()
 {
  MOSAD_O* algo1 = new MOSAD_O();
  Requirements* config = new Requirements("M_Config.txt");
- algo->initialize(config);
+ algo->initialize(config); //configuration of the algorithm
 }
 ```
 Calling the execute() function the algorithm begins the run:
@@ -34,9 +34,26 @@ int main()
  MOSAD_O* algo1 = new MOSAD_O();
  Requirements* config = new Requirements("M_Config.txt");
  algo->initialize(config);
- algo->execute();
+ algo->execute(); //To run the algorithm
 }
 ```
+
+In order to show the results is possible to print in the screen and save in a file:
+```C++
+#include "headers/MOSAD_O.h"
+
+int main()
+{
+ MOSAD_O* algo1 = new MOSAD_O();
+ Requirements* config = new Requirements("M_Config.txt");
+ algo->initialize(config);
+ algo->execute();
+ P = algo->getSolutionSet();
+ Output::showOnlyObjectives(P); //To print the results in the screen
+ Output::saveSolutionSet(P,"Population.txt"); //to save the results in a file
+}
+```
+
 To run an experiment, it is necesary to supply the configuration file M_config.txt:
 
 * M_Problem.txt
