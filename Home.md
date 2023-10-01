@@ -1,10 +1,30 @@
+# Introduction
 Welcome to the MOSAD_Os wiki!
 
 MOSAD_Os stand for Multi-objective Simulated Annealing based on Decomposition software.
 
 # Usage
 
+For example, the use of the MOSA/D-O algorithm first is necessary to create the object:
+```C++
+#include "headers/MOSAD_O.h"
 
+int main()
+{
+ MOSAD_O* algo1 = new MOSAD_O();
+}
+```
+Next, the object must be initialized:
+```C++
+#include "headers/MOSAD_O.h"
+
+int main()
+{
+ MOSAD_O* algo1 = new MOSAD_O();
+ Requirements* config = new Requirements("M_Config.txt");
+ algo->initialize(config);
+}
+```
 To run an experiment, it is necesary to supply the configuration file M_config.txt:
 
 * M_Problem.txt
