@@ -25,6 +25,18 @@ int main()
  algo->initialize(config);
 }
 ```
+Calling the execute() function the algorithm begins the run:
+```C++
+#include "headers/MOSAD_O.h"
+
+int main()
+{
+ MOSAD_O* algo1 = new MOSAD_O();
+ Requirements* config = new Requirements("M_Config.txt");
+ algo->initialize(config);
+ algo->execute();
+}
+```
 To run an experiment, it is necesary to supply the configuration file M_config.txt:
 
 * M_Problem.txt
