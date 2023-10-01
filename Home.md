@@ -1,7 +1,7 @@
 # Introduction
 Welcome to the MOSAD_Os wiki!
 
-MOSAD_Os stand for Multi-objective Simulated Annealing based on Decomposition software.
+MOSAD_Os stands for **Multi-objective Simulated Annealing based on Decomposition software**.
 
 # Usage
 
