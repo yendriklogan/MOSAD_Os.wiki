@@ -75,7 +75,7 @@ Results on the screen of applying the function `Output::showOnlyObjectives(P)`:
 ## Configuration Files
 To run an experiment, it is necessary to supply the configuration files "M_Config.txt" and "M_Problem.txt"
 
-Example: Configuration files to MOSA/D-O for the problem DTLZ1 with three objectives and one decision maker.
+Example: Configuration files to MOSA/D-O for the problem DTLZ1 with five objectives and one decision maker.
 
 Configuration file:
 
