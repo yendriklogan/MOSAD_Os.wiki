@@ -120,3 +120,18 @@ Problem file:
 #NUM-DEC-VARS 7 //number of decision variables
 ```
 # Visualization Options
+
+There are three options to see the results on screen:
+
+- To see decision variables and the objectives
+```
+Output::showVarsAndObjs(SolutionSet population);
+```
+- To see only decision variables
+```
+Output::showOnlyVariables(SolutionSet population);
+```
+- To see only objectives
+```
+Output::showOnlyObjectives(SolutionSet population);
+```
