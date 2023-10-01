@@ -124,8 +124,8 @@ Problem file:
 **M_Problem.txt**
 ```
 #Problem PDTLZ1  //problem DTLZ1
-#NUM-OBJS 3      //number of objectives
-#NUM-DEC-VARS 7 //number of decision variables
+#NUM-OBJS 5      //number of objectives
+#NUM-DEC-VARS 9 //number of decision variables
 ```
 # Visualization Options
 
