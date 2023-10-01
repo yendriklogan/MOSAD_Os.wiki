@@ -1,6 +1,11 @@
 Welcome to the MOSAD_Os wiki!
+
+MOSAD_Os stand for Multi-objective Simulated Annealing based on Decomposition software.
+
 # Usage
-To run a experiment is necesary to supply the configuration file M_config.txt:
+
+
+To run an experiment, it is necesary to supply the configuration file M_config.txt:
 
 * M_Problem.txt
 * M_Config.txt
