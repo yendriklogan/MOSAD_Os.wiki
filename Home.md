@@ -5,7 +5,9 @@ MOSAD_Os stands for **Multi-objective Simulated Annealing based on Decomposition
 
 # Usage
 
-For example, the use of the MOSA/D-O algorithm first is necessary to create the object:
+For example, the use of the MOSA/D-O algorithm first is necessary to create the object in Main.cpp :
+
+**Main.cpp**
 ```C++
 #include "headers/MOSAD_O.h" //library for MOSA/D-=
 
@@ -15,6 +17,8 @@ int main()
 }
 ```
 Next, the object must be initialized:
+
+**Main.cpp**
 ```C++
 #include "headers/MOSAD_O.h"
 
@@ -26,6 +30,8 @@ int main()
 }
 ```
 Calling the execute() function, the algorithm begins the run:
+
+**Main.cpp**
 ```C++
 #include "headers/MOSAD_O.h"
 
@@ -39,6 +45,8 @@ int main()
 ```
 
 To show the results, it is possible to print on the screen and save it in a file:
+
+**Main.cpp**
 ```C++
 #include "headers/MOSAD_O.h"
 
