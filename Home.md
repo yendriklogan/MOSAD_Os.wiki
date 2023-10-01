@@ -54,7 +54,7 @@ int main()
 }
 ```
 ## Configuration Files
-To run an experiment, it is necessary to supply the configuration file M_Config.txt and M_Proble.txt:
+To run an experiment, it is necessary to supply the configuration files M_Config.txt and M_Problem.txt:
 
 #### M_Config_File.txt
 ```
