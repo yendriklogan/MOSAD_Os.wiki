@@ -53,13 +53,10 @@ int main()
  Output::saveSolutionSet(P,"Population.txt"); //to save the results in a file
 }
 ```
+## Configuration Files
+To run an experiment, it is necessary to supply the configuration file M_Config.txt and M_Proble.txt:
 
-To run an experiment, it is necesary to supply the configuration file M_config.txt:
-
-* M_Problem.txt
-* M_Config.txt
-
-#### ------------------------------- M_Config_File -------------------------------
+#### M_Config_File.txt
 ```
 #maxEvaluations 100100
 #N 100
@@ -90,7 +87,7 @@ To run an experiment, it is necesary to supply the configuration file M_config.t
 
 #NUM-INITIAL-SOLS 0
 ```
-#### ------------------------------- M_Problem.txt -------------------------------
+#### M_Problem.txt
 ```
 #Problem PDTLZ1
 #NUM-OBJS 3
