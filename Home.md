@@ -70,6 +70,8 @@ To run an experiment, it is necessary to supply the configuration files M_Config
 
 Example:
 
+Configuration file:
+
 **M_Config_File.txt**
 ```
 #maxEvaluations 100100
@@ -108,9 +110,11 @@ Example:
 
 #NUM-INITIAL-SOLS 0
 ```
+Problem file:
+
 **M_Problem.txt**
 ```
-#Problem PDTLZ1
-#NUM-OBJS 3
-#NUM-DEC-VARS 7
+#Problem PDTLZ1  //problem DTLZ1
+#NUM-OBJS 3      //number of objectives
+#NUM-DEC-VARS 7 //number of variables of decision
 ```
