@@ -11,7 +11,7 @@ For example, the use of the MOSA/D-O algorithm first is necessary to create the 
 
 int main()
 {
- MOSAD_O* algo1 = new MOSAD_O(); //Instance
+ MOSAD_O* algo = new MOSAD_O(); //Instance
 }
 ```
 Next, the object must be initialized:
@@ -20,7 +20,7 @@ Next, the object must be initialized:
 
 int main()
 {
- MOSAD_O* algo1 = new MOSAD_O();
+ MOSAD_O* algo = new MOSAD_O();
  Requirements* config = new Requirements("M_Config.txt");
  algo->initialize(config); //configuration of the algorithm
 }
@@ -31,7 +31,7 @@ Calling the execute() function the algorithm begins the run:
 
 int main()
 {
- MOSAD_O* algo1 = new MOSAD_O();
+ MOSAD_O* algo = new MOSAD_O();
  Requirements* config = new Requirements("M_Config.txt");
  algo->initialize(config);
  algo->execute(); //To run the algorithm
@@ -44,7 +44,7 @@ In order to show the results is possible to print in the screen and save in a fi
 
 int main()
 {
- MOSAD_O* algo1 = new MOSAD_O();
+ MOSAD_O* algo = new MOSAD_O();
  Requirements* config = new Requirements("M_Config.txt");
  algo->initialize(config);
  algo->execute();
