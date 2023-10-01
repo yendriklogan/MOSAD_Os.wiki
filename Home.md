@@ -53,7 +53,7 @@ int main()
  Output::saveSolutionSet(P,"Population.txt"); //to save the results in a file
 }
 ```
-Results:
+Results of apply the function `Output::showOnlyObjectives(P)`:
 ```
 1) [ 3.53060763921936e-06 0.000599969645878189 0.499396499746483 ]
 2) [ 0.000187641431096533 1.45717945383981e-06 0.49981090138945 ]
@@ -68,7 +68,16 @@ Results:
 ## Configuration Files
 To run an experiment, it is necessary to supply the configuration files M_Config.txt and M_Problem.txt:
 
-#### M_Config_File.txt
+Example:
+| Parameter      | Value |
+| --------- | -----:|
+| Maximal function evaluations  | 100100 |
+| Population     |   100 |
+| Number of objectives      |    3 |
+| Problem file      |    M_Problem.txt |
+
+
+**M_Config_File.txt**
 ```
 #maxEvaluations 100100
 #N 100
@@ -99,7 +108,7 @@ To run an experiment, it is necessary to supply the configuration files M_Config
 
 #NUM-INITIAL-SOLS 0
 ```
-#### M_Problem.txt
+**M_Problem.txt**
 ```
 #Problem PDTLZ1
 #NUM-OBJS 3
