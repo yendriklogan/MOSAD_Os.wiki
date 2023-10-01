@@ -124,14 +124,19 @@ Problem file:
 There are three options to see the results on screen:
 
 - To see decision variables and the objectives
-```
+```C++
 Output::showVarsAndObjs(SolutionSet population);
 ```
 - To see only decision variables
-```
+```C++
 Output::showOnlyVariables(SolutionSet population);
 ```
 - To see only objectives
-```
+```C++
 Output::showOnlyObjectives(SolutionSet population);
+```
+# Save option
+it is possible to save the results with the option:
+```C++
+Output::saveSolutionSet(SolutionSet population, String path);
 ```
