@@ -25,7 +25,7 @@ int main()
  algo->initialize(config); //configuration of the algorithm
 }
 ```
-Calling the execute() function the algorithm begins the run:
+Calling the execute() function, the algorithm begins the run:
 ```C++
 #include "headers/MOSAD_O.h"
 
@@ -38,7 +38,7 @@ int main()
 }
 ```
 
-In order to show the results is possible to print in the screen and save in a file:
+To show the results, it is possible to print on the screen and save it in a file:
 ```C++
 #include "headers/MOSAD_O.h"
 
@@ -49,11 +49,11 @@ int main()
  algo->initialize(config);
  algo->execute();
  P = algo->getSolutionSet();
- Output::showOnlyObjectives(P); //To print the results in the screen
+ Output::showOnlyObjectives(P); //To print the results on screen
  Output::saveSolutionSet(P,"Population.txt"); //to save the results in a file
 }
 ```
-Results of apply the function `Output::showOnlyObjectives(P)`:
+Results of applying the function `Output::showOnlyObjectives(P)`:
 ```
 1) [ 3.53060763921936e-06 0.000599969645878189 0.499396499746483 ]
 2) [ 0.000187641431096533 1.45717945383981e-06 0.49981090138945 ]
@@ -119,3 +119,4 @@ Problem file:
 #NUM-OBJS 3      //number of objectives
 #NUM-DEC-VARS 7 //number of decision variables
 ```
+# Visualization Options
