@@ -69,33 +69,33 @@ Results of apply the function `Output::showOnlyObjectives(P)`:
 To run an experiment, it is necessary to supply the configuration files M_Config.txt and M_Problem.txt:
 
 Example:
-| Parameter      | Value |
-| --------- | -----:|
-| Maximal function evaluations  | 100100 |
-| Population     |   100 |
-| Number of objectives      |    3 |
-| Problem file      |    M_Problem.txt |
-
 
 **M_Config_File.txt**
 ```
 #maxEvaluations 100100
-#N 100
+#N 100 
+
+//Simulated annealing parameters
 #Ti 1
 #Tf 0.0000001
 #L 2
 #alpha 0.98
 
-#Problem-Instance M_Problem.txt //Problem file
+//Problem file
+#Problem-Instance M_Problem.txt 
 
-#WeightVectorModel CAModel
+//Decomposition parameters
+#WeightVectorModel CAModel  
 #CAModel-NumberOfVectors 100
 #CAModel-NumberOfObjectives 3
+
+//Differential evolution parameters
 #DEmutation RandOneDEMutation
 #RandOneDEMutation-scaleFactor 0.5
 #crossover BinomialCrossover
 #BinomialCrossover-crossoverRate 0.2
 
+//Preference model
 #outranking-model FDEA_Outranking
 #NUM-OBJS 3
 #DM-ID 1
