@@ -59,13 +59,6 @@ To run an experiment, it is necesary to supply the configuration file M_config.t
 * M_Problem.txt
 * M_Config.txt
 
-#### ------------------------------- M_Problem.txt -------------------------------
-```
-#Problem PDTLZ1
-#NUM-OBJS 3
-#NUM-DEC-VARS 7
-```
-
 #### ------------------------------- M_Config_File -------------------------------
 ```
 #maxEvaluations 100100
@@ -96,4 +89,10 @@ To run an experiment, it is necesary to supply the configuration file M_config.t
 0.510 0.750
 
 #NUM-INITIAL-SOLS 0
+```
+#### ------------------------------- M_Problem.txt -------------------------------
+```
+#Problem PDTLZ1
+#NUM-OBJS 3
+#NUM-DEC-VARS 7
 ```
