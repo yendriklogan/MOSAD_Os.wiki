@@ -128,7 +128,7 @@ Problem file:
 ```
 # Visualization Options
 
-There are three options to see the results on screen:
+There are three options in "Output.h" to see the results on screen:
 
 - To see decision variables and the objectives
 ```C++
@@ -143,7 +143,7 @@ Output::showOnlyVariables(SolutionSet population);
 Output::showOnlyObjectives(SolutionSet population);
 ```
 # Save option
-it is possible to save the results with the option:
+it is possible to save the results using "Output.h" with the option:
 ```C++
 Output::saveSolutionSet(SolutionSet population, String path);
 ```
