@@ -44,11 +44,12 @@ int main()
 }
 ```
 
-To show the results, it is possible to print on the screen and save it in a file:
+To show the results (using Output.h), it is possible to print on the screen and save it in a file:
 
 **Main.cpp**
 ```C++
 #include "headers/MOSAD_O.h"
+#include "headers/Output.h"
 
 int main()
 {
