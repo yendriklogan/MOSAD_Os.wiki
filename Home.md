@@ -143,7 +143,7 @@ Output::showOnlyVariables(SolutionSet population);
 Output::showOnlyObjectives(SolutionSet population);
 ```
 # Save option
-it is possible to save the results using "Output.h" with the option:
+It is possible to save the results using "Output.h" with the option:
 ```C++
 Output::saveSolutionSet(SolutionSet population, String path);
 ```
