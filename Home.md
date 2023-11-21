@@ -109,14 +109,6 @@ Configuration file:
 230.796 239.736 213.855 223.208 195.691 236.871 209.92 216.314 243.196 274.022
 #LAMBDA 0.66 0.66
 ```
-Problem file:
-
-**M_Problem.txt**
-```
-#Problem PDTLZ1  //problem DTLZ1
-#NUM-OBJS 5      //number of objectives
-#NUM-DEC-VARS 9 //number of decision variables
-```
 # Visualization Options
 
 There are three options in "Output.h" to see the results on screen:
